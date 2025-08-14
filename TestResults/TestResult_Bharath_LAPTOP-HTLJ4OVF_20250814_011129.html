@@ -1,0 +1,147 @@
+﻿<html xmlns:tp="http://schemas.datacontract.org/2004/07/Microsoft.VisualStudio.TestPlatform.Extensions.HtmlLogger.ObjectModel" xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+  <body>
+    <h1>Test run details</h1>
+    <div class="summary">
+      <div class="block"><span>Total tests</span><div class="total-tests">3</div><br></div>
+      <div class="block"><span>Passed  : </span><span class="passedTests">1</span><br><span>Failed  : </span><span class="failedTests">1</span><br><span>Skipped : </span><span class="skippedTests">0</span><br></div>
+      <div class="block"><span>Pass percentage</span><div class="pass-percentage">33 %</div><br></div>
+      <div class="block"><span>Run duration</span><div class="test-run-time">15s 387ms</div><br></div><br></div>
+    <h2>Failed Results</h2><details open=""><summary>E:\ProjectZ\AutomationFramework\bin\Debug\net9.0-windows\AutomationFramework.dll</summary><div class="inner-row" Id="-872021173-failedResult">
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> StartVMAndRunPowerShellCommand​</span><div class="duration"><span>13s 841ms</span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>  Assert.That(result.Contains("success") || result.Contains("already running"), Is.True)
+  Expected: True
+  But was:  False
+</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>   at AutomationFramework.StepDefinitions.VMOperationsSteps.GivenTheVMIsRunning(String vmName) in E:\ProjectZ\AutomationFramework\StepDefinitions\VMOperationsSteps.cs:line 25
+
+1)    at AutomationFramework.StepDefinitions.VMOperationsSteps.GivenTheVMIsRunning(String vmName) in E:\ProjectZ\AutomationFramework\StepDefinitions\VMOperationsSteps.cs:line 25
+
+</pre></span><br></div>
+        </div>
+      </div></details><h2>All Results</h2><details><summary>E:\ProjectZ\AutomationFramework\bin\Debug\net9.0-windows\AutomationFramework.dll</summary><div class="inner-row" Id="-872021173">
+        <div class="leaf-division">
+          <div><span class="pass">✔</span><span> Test1​</span><div class="duration"><span>76ms</span><br></div>
+          </div>
+          <div class="error-info"></div>
+        </div>
+        <div class="leaf-division">
+          <div><span> OpenOracleVMInUIAndCheckIfVMIsOpened​</span><div class="duration"><span>8s 591ms</span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>UI automation for starting the VM is not implemented.</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> StartVMAndRunPowerShellCommand​</span><div class="duration"><span>13s 841ms</span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>  Assert.That(result.Contains("success") || result.Contains("already running"), Is.True)
+  Expected: True
+  But was:  False
+</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>   at AutomationFramework.StepDefinitions.VMOperationsSteps.GivenTheVMIsRunning(String vmName) in E:\ProjectZ\AutomationFramework\StepDefinitions\VMOperationsSteps.cs:line 25
+
+1)    at AutomationFramework.StepDefinitions.VMOperationsSteps.GivenTheVMIsRunning(String vmName) in E:\ProjectZ\AutomationFramework\StepDefinitions\VMOperationsSteps.cs:line 25
+
+</pre></span><br></div>
+        </div>
+      </div></details><div>
+      <h2>Informational messages</h2><span>NUnit Adapter 4.6.0.0: Test execution started</span><br><span>Running all tests in E:\ProjectZ\AutomationFramework\bin\Debug\net9.0-windows\AutomationFramework.dll</span><br><span>   NUnit3TestExecutor discovered 3 of 3 NUnit test cases using Current Discovery mode, Non-Explicit run</span><br><span>[01:11:15 INF] Sample test started
+</span><br><span>VBoxManage.exe: error: Machine 'DemoVM' is not currently running.</span><br><span>VBoxManage.exe: error: An unexpected process (PID=0x00002420) has tried to lock the machine 'DemoVM', while only the process started by LaunchVMProcess (PID=0x000027AC) is allowed</span><br><span>VBoxManage.exe: error: Details: code E_ACCESSDENIED (0x80070005), component MachineWrap, interface IMachine, callee IUnknown</span><br><span>VBoxManage.exe: error: Context: "LockMachine(a-&gt;session, LockType_Shared)" at line 369 of file VBoxManageControlVM.cpp</span><br><span>Given I open Oracle VirtualBox Manager
+[01:11:15 INF] Opening Oracle VirtualBox Manager
+[01:11:18 INF] Screenshot saved: Screenshots/screenshot_20250814_011118_OpenVMManager.png
+-&gt; done: OracleVMSteps.GivenIOpenOracleVirtualBoxManager() (3.3s)
+When I start the VM "DemoVM" using UI
+[01:11:18 INF] Screenshot saved: Screenshots/screenshot_20250814_011118_StartVM_DemoVM.png
+-&gt; error: UI automation for starting the VM is not implemented. (0.1s)
+Then I should be able to run automation inside the VM
+-&gt; skipped because of previous errors
+[01:11:18 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:11:19 INF] VBoxManage output: 
+[01:11:19 INF] VM 'DemoVM' powered off at scenario end. Result: 
+[01:11:19 INF] Re-launched VirtualBox Manager UI at scenario end.
+[01:11:24 INF] VirtualBox Manager process (PID: 14316) killed at scenario end.
+[01:11:24 INF] VirtualBox Manager process (PID: 17584) killed at scenario end.
+[01:11:24 INF] VirtualBox VM process (PID: 10156) killed at scenario end.
+[01:11:24 INF] VirtualBox VM process (PID: 2516) killed at scenario end.
+[01:11:24 INF] VirtualBox VM process (PID: 14284) killed at scenario end.
+</span><br><span>OpenOracleVMInUIAndCheckIfVMIsOpened: UI automation for starting the VM is not implemented.</span><br><span>VBoxManage.exe: error: The VM session was aborted</span><br><span>VBoxManage.exe: error: Details: code E_FAIL (0x80004005), component SessionMachine, interface ISession</span><br><span>VBoxManage.exe: error: Machine 'DemoVM' is not currently running.</span><br><span>Given the VM "DemoVM" is running
+[01:11:15 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:11:15 INF] VBoxManage output: 
+[01:11:15 INF] Power off VM result: 
+[01:11:15 INF] [VMOperationsSteps] Headless config: False, using typeArg: gui
+[01:11:15 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe startvm "DemoVM" --type gui
+[01:11:24 INF] VBoxManage output: Waiting for VM "DemoVM" to power on...
+
+[01:11:24 INF] Start VM result: Waiting for VM "DemoVM" to power on...
+
+-&gt; error:   Assert.That(result.Contains("success") || result.Contains("already running"), Is.True)
+  Expected: True
+  But was:  False
+ (8.7s)
+When I run "Get-Process" in PowerShell as admin
+-&gt; skipped because of previous errors
+Then the output should contain "explorer"
+-&gt; skipped because of previous errors
+[01:11:24 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:11:24 INF] VBoxManage output: 
+[01:11:24 INF] VM 'DemoVM' powered off at scenario end. Result: 
+[01:11:24 INF] Re-launched VirtualBox Manager UI at scenario end.
+[01:11:29 INF] VirtualBox Manager process (PID: 18460) killed at scenario end.
+</span><br><span>NUnit Adapter 4.6.0.0: Test execution complete</span><br></div>
+  </body>
+  <style>
+        body { font-family: Calibri, Verdana, Arial, sans-serif; background-color: White; color: Black; }
+        h2 {
+        margin-top: 15px;
+        margin-bottom:10px;
+        }
+        pre {
+        white-space: pre-wrap;
+        }
+        .summary {font-family:monospace;
+        display: -webkit-flex; /* Safari */
+        -webkit-flex-wrap: wrap; /* Safari 6.1+ */
+        display: flex;
+        flex-wrap: wrap;
+        }
+        .row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#d7e9fa;
+        }
+        .list-row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#ffffff;
+        }
+        .inner-row{
+        border: 2px solid #ffffff;
+        padding-left:1%;
+        margin-left:1%;
+        background-color:#ffffff;
+        }
+        .block{
+        width : 150px;
+        }
+        .leaf-division{
+        border: 2px solid #ffffff;
+        background-color:#e6eff7;
+        }
+        .pass { color: #0c0; }
+        .fail { color: #c00; }
+        .error-message { color : brown; }
+        .error-stack-trace { color: brown; }
+        .duration {float:right;padding-right:1%;}
+        .total-tests { font-size : 30px}
+        .test-run-time { font-size : 30px}
+        .pass-percentage { font-size : 30px}
+        .error-info{
+        margin-left:16px;
+        }
+      </style>
+</html>

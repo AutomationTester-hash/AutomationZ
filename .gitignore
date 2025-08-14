@@ -1,0 +1,26 @@
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore logs and reports
+Logs/
+Reports/
+*.log
+*.trx
+TestResults.html
+
+# Ignore user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore VS Code settings
+.vscode/
+
+*.tmp
+*.bak
+
+# Ignore Allure results (if used)
+allure-results/
+allure-report/

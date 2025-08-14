@@ -1,0 +1,115 @@
+﻿<html xmlns:tp="http://schemas.datacontract.org/2004/07/Microsoft.VisualStudio.TestPlatform.Extensions.HtmlLogger.ObjectModel" xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+  <body>
+    <h1>Test run details</h1>
+    <div class="summary">
+      <div class="block"><span>Total tests</span><div class="total-tests">3</div><br></div>
+      <div class="block"><span>Passed  : </span><span class="passedTests">2</span><br><span>Failed  : </span><span class="failedTests">0</span><br><span>Skipped : </span><span class="skippedTests">0</span><br></div>
+      <div class="block"><span>Pass percentage</span><div class="pass-percentage">66 %</div><br></div>
+      <div class="block"><span>Run duration</span><div class="test-run-time">23s 8ms</div><br></div><br></div>
+    <h2>All Results</h2><details><summary>E:\ProjectZ\check\AutomationFramework\bin\Debug\net9.0-windows\AutomationFramework.dll</summary><div class="inner-row" Id="1273646443">
+        <div class="leaf-division">
+          <div><span class="pass">✔</span><span> Test1​</span><div class="duration"><span>323ms</span><br></div>
+          </div>
+          <div class="error-info"></div>
+        </div>
+        <div class="leaf-division">
+          <div><span> OpenOracleVMInUIAndCheckIfVMIsOpened​</span><div class="duration"><span>8s 842ms</span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>UI automation for starting the VM is not implemented.</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="pass">✔</span><span> StartVMAndRunPowerShellCommand​</span><div class="duration"><span>19s 170ms</span><br></div>
+          </div>
+          <div class="error-info"></div>
+        </div>
+      </div></details><div>
+      <h2>Informational messages</h2><span>NUnit Adapter 4.6.0.0: Test execution started</span><br><span>Running all tests in E:\ProjectZ\check\AutomationFramework\bin\Debug\net9.0-windows\AutomationFramework.dll</span><br><span>   NUnit3TestExecutor discovered 3 of 3 NUnit test cases using Current Discovery mode, Non-Explicit run</span><br><span>[01:18:59 INF] Sample test started
+</span><br><span>VBoxManage.exe: error: Machine 'DemoVM' is not currently running.</span><br><span>VBoxManage.exe: error: An unexpected process (PID=0x000028B4) has tried to lock the machine 'DemoVM', while only the process started by LaunchVMProcess (PID=0x00001460) is allowed</span><br><span>VBoxManage.exe: error: Details: code E_ACCESSDENIED (0x80070005), component MachineWrap, interface IMachine, callee IUnknown</span><br><span>VBoxManage.exe: error: Context: "LockMachine(a-&gt;session, LockType_Shared)" at line 369 of file VBoxManageControlVM.cpp</span><br><span>Given I open Oracle VirtualBox Manager
+[01:18:59 INF] Opening Oracle VirtualBox Manager
+[01:19:03 INF] Screenshot saved: Screenshots/screenshot_20250814_011903_OpenVMManager.png
+-&gt; done: OracleVMSteps.GivenIOpenOracleVirtualBoxManager() (3.7s)
+When I start the VM "DemoVM" using UI
+[01:19:03 INF] Screenshot saved: Screenshots/screenshot_20250814_011903_StartVM_DemoVM.png
+-&gt; error: UI automation for starting the VM is not implemented. (0.0s)
+Then I should be able to run automation inside the VM
+-&gt; skipped because of previous errors
+[01:19:03 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:19:03 INF] VBoxManage output: 
+[01:19:03 INF] VM 'DemoVM' powered off at scenario end. Result: 
+[01:19:08 INF] VirtualBox Manager process (PID: 20252) killed at scenario end.
+</span><br><span>OpenOracleVMInUIAndCheckIfVMIsOpened: UI automation for starting the VM is not implemented.</span><br><span>0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%</span><br><span>Given the VM "DemoVM" is running
+[01:19:00 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:19:00 INF] VBoxManage output: 
+[01:19:00 INF] Power off VM result: 
+[01:19:00 INF] [VMOperationsSteps] Headless config: False, using typeArg: gui
+[01:19:00 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe startvm "DemoVM" --type gui
+[01:19:12 INF] VBoxManage output: Waiting for VM "DemoVM" to power on...
+VM "DemoVM" has been successfully started.
+
+[01:19:12 INF] Start VM result: Waiting for VM "DemoVM" to power on...
+VM "DemoVM" has been successfully started.
+
+-&gt; done: VMOperationsSteps.GivenTheVMIsRunning("DemoVM") (12.5s)
+When I run "Get-Process" in PowerShell as admin
+-&gt; done: VMOperationsSteps.WhenIRunInPowerShellAsAdmin("Get-Process") (1.3s)
+Then the output should contain "explorer"
+-&gt; done: VMOperationsSteps.ThenTheOutputShouldContain("explorer") (0.0s)
+[01:19:13 INF] Running VBoxManage: C:\Program Files\Oracle\VirtualBox\VBoxManage.exe controlvm "DemoVM" poweroff
+[01:19:14 INF] VBoxManage output: 
+[01:19:14 INF] VM 'DemoVM' powered off at scenario end. Result: 
+</span><br><span>NUnit Adapter 4.6.0.0: Test execution complete</span><br></div>
+  </body>
+  <style>
+        body { font-family: Calibri, Verdana, Arial, sans-serif; background-color: White; color: Black; }
+        h2 {
+        margin-top: 15px;
+        margin-bottom:10px;
+        }
+        pre {
+        white-space: pre-wrap;
+        }
+        .summary {font-family:monospace;
+        display: -webkit-flex; /* Safari */
+        -webkit-flex-wrap: wrap; /* Safari 6.1+ */
+        display: flex;
+        flex-wrap: wrap;
+        }
+        .row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#d7e9fa;
+        }
+        .list-row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#ffffff;
+        }
+        .inner-row{
+        border: 2px solid #ffffff;
+        padding-left:1%;
+        margin-left:1%;
+        background-color:#ffffff;
+        }
+        .block{
+        width : 150px;
+        }
+        .leaf-division{
+        border: 2px solid #ffffff;
+        background-color:#e6eff7;
+        }
+        .pass { color: #0c0; }
+        .fail { color: #c00; }
+        .error-message { color : brown; }
+        .error-stack-trace { color: brown; }
+        .duration {float:right;padding-right:1%;}
+        .total-tests { font-size : 30px}
+        .test-run-time { font-size : 30px}
+        .pass-percentage { font-size : 30px}
+        .error-info{
+        margin-left:16px;
+        }
+      </style>
+</html>
